@@ -1,0 +1,10 @@
+{
+  "type": "analyze",
+  "payload": {
+    "topic": "realtime-guard",
+    "reason": "mem=68.7 cpu=78.4 disk={'C:': 86.2, 'D:': 85.01}"
+  },
+  "id": "rt-guard-29970273",
+  "created_at": "2026-12-26T02:42:34+00:00",
+  "created_by": "local-submit"
+}
